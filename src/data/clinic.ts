@@ -20,12 +20,12 @@ export const clinic = {
   nombre: "Novavision",
   logo: "/logo.png",
   direccion:
-    "Prolongación Boulevard Tutunichapa y 1.ª Diagonal Dr. Arturo Romero, Edificio Condominio Médico #328, piso 8, local 81, Colonia Médica, San Salvador",
+    "Hospital Instituto de Ojos, Prolongación Boulevard Tutunichapa #326, segundo piso, local 312A, Colonia Médica, San Salvador",
   telefono: "2124-3333",
   whatsapp: "50370681751",
   horarios:
     "Lunes a viernes de 8:00 AM a 6:00 PM\nSábado de 8:00 AM a 2:00 PM",
-  wazeUrl: "https://www.waze.com/ul?ll=13.70671%2C-89.20171&navigate=yes",
+  wazeUrl: "https://waze.com/ul/hd42tfpm9y",
   experiencia:
     "Dos oftalmólogos en Colonia Médica, San Salvador, El Salvador. Brindamos consulta oftalmológica privada con evaluación visual, diagnóstico de catarata, enfermedades de retina y nervio óptico, cirugía refractiva, segmento anterior y procedimientos láser.",
   serviciosIntro:
@@ -73,7 +73,7 @@ export const clinic = {
       telefonos: ["2124-3333"],
       whatsapp: "50370681751",
       ubicaciones: [
-        "Edificio Condominio Médico, Local 81, Colonia Médica"
+        "Hospital Instituto de Ojos, segundo piso, local 312A, Colonia Médica"
       ],
       redes: {
         facebook: "https://www.facebook.com/p/Dr-Andy-Alvarenga-61550500635458/",
@@ -122,7 +122,7 @@ export const clinic = {
       ],
       telefonos: ["2124-3333"],
       whatsapp: "50379893654",
-      ubicaciones: ["Edificio Condominio Médico, Local 81, Colonia Médica"],
+      ubicaciones: ["Hospital Instituto de Ojos, segundo piso, local 312A, Colonia Médica"],
       redes: {
         facebook: "https://www.facebook.com/profile.php?id=61577085250770",
         instagram: "https://www.instagram.com/drakarlavides",

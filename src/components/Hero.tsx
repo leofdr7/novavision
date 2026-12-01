@@ -245,7 +245,7 @@ export function Hero() {
                 Ubicación
               </dt>
               <dd className="mt-1 text-sm leading-snug text-ink-soft">
-                Colonia Médica, San Salvador
+                Hospital Instituto de Ojos, Colonia Médica, San Salvador 
               </dd>
             </div>
           </dl>

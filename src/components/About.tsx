@@ -51,7 +51,7 @@ export function About() {
                 </h3>
                 <p className="mt-3 text-ink-soft">{clinic.experiencia}</p>
                 <p className="mt-3 text-sm text-muted">
-                  Edificio Condominio Médico, Local 81, Colonia Médica.
+                  Hospital Instituto de Ojos, segundo piso, local 312A, Colonia Médica.
                 </p>
               </div>
             </article>
