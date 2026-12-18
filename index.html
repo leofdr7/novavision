@@ -369,12 +369,7 @@
     <!-- Google tag (gtag.js). Carga async = no bloquea render ni SEO.
          Reemplazar AW-XXXXXXX por el ID de cuenta de Google Ads una vez se genere. -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=AW-XXXXXXX"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'AW-XXXXXXX');
-    </script>
+    <script src="/gtag-init.js"></script>
   </head>
   <body>
     <div id="root"></div>
